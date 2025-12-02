@@ -1,0 +1,82 @@
+.project-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Garante que a imagem não "vaze" das bordas */
+  display: flex;
+  flex-direction: column; /* Coloca a imagem em cima e o conteúdo embaixo */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 350px; /* Largura fixa para cada card */
+}
+
+.project-card:hover {
+  transform: translateY(-5px); /* Efeito "levantar" ao passar o mouse */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.project-image-container {
+  width: 100%;
+  height: 200px; /* Altura fixa para a imagem */
+  background-color: #f0f0f0; /* Cor de fundo caso a imagem falhe */
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Garante que a imagem cubra o espaço sem distorcer */
+}
+
+.project-content {
+  padding: 20px;
+  /* Garante que o conteúdo ocupe o espaço restante */
+  flex-grow: 1; 
+  display: flex;
+  flex-direction: column;
+}
+
+.project-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.project-description {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 20px;
+  /* Garante que a descrição ocupe o espaço antes dos links */
+  flex-grow: 1; 
+}
+
+.project-links {
+  display: flex;
+  justify-content: flex-start; /* Alinha links à esquerda */
+  gap: 15px; /* Espaço entre os links */
+}
+
+.project-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #007bff;
+  padding: 8px 12px;
+  border: 2px solid #007bff;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+/* Estilo especial para o botão "Demo" */
+.project-link.demo {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.project-link.demo:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}

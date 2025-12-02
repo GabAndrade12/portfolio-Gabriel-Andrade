@@ -1,0 +1,28 @@
+.footer {
+  background-color: #333; /* Fundo cinza bem escuro */
+  color: #fff; /* Texto branco */
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: auto; /* Garante que fique no final */
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer p {
+  margin: 5px 0; /* Espaçamento pequeno entre as linhas */
+  font-size: 0.9rem; /* Fonte levemente menor que o resto do site */
+  color: #cccccc; /* Um cinza claro, para não cansar a vista */
+}
+
+.footer-tech {
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+/* Deixa o texto em negrito mais branco para destacar */
+.footer-tech strong {
+  color: #ffffff; 
+}

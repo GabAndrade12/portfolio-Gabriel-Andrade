@@ -1,0 +1,65 @@
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px 10px;
+    background-color: #ffffff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 120px; 
+    height: 140px; 
+    text-align: center;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.skill-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+/* NOVO ESTILO: Garante que o ícone PNG ou SVG se ajuste ao wrapper */
+.skill-icon-img {
+    /* DEFINE O TAMANHO FIXO DO ÍCONE */
+    width: 40px; 
+    height: 40px;
+    
+    /* Isso garante que a imagem não fique esticada, cobrindo o espaço de 40x40 */
+    object-fit: contain; 
+    margin: 0;
+    padding: 0;
+    /* Adiciona uma margem interna para separar a imagem do fundo colorido (wrapper) */
+    padding: 5px; 
+    background-color: white; /* Dá um fundo branco para ícones que tem partes transparentes/vazadas */
+    border-radius: 50%;
+}
+
+
+/* REMOVER OU IGNORAR: O placeholder antigo não é mais necessário */
+/*
+.skill-icon-placeholder {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff; 
+    margin: 0;
+    line-height: 1;
+}
+
+
+.skill-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}

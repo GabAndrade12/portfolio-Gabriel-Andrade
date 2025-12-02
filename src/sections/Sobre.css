@@ -1,0 +1,113 @@
+/* Container principal da seção Sobre */
+.sobre-container {
+  /* Espaçamento interno (vertical, horizontal) */
+  /* O padding-top maior (100px) ajuda a compensar
+     a altura do Navbar, caso a pessoa clique no link */
+  padding: 100px 40px; 
+  background-color: #ffffff; /* Fundo branco, para contrastar com o Hero */
+  text-align: center; /* Centraliza o título */
+}
+
+/* O container do conteúdo (texto + skills) */
+.sobre-content {
+  max-width: 800px; /* Limita a largura para melhor leitura */
+  margin: 0 auto; /* Centraliza o bloco de conteúdo */
+}
+
+.sobre-title {
+  font-size: 2.5rem; /* 40px */
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Estilo dos parágrafos de texto */
+.sobre-content p {
+  font-size: 1.5rem; /* 17.6px */
+  line-height: 1.6; /* Espaçamento entre linhas, facilita a leitura */
+  color: #555;
+  text-align: left; /* Parágrafos justificados à esquerda são mais fáceis de ler */
+  margin-bottom: 20px;
+}
+
+/* Título da subseção de habilidades */
+.skills-title {
+  font-size: 1.8rem; /* 28.8px */
+  font-weight: 600;
+  color: #444;
+  margin-top: 40px; /* Espaço acima */
+  margin-bottom: 20px; /* Espaço abaixo */
+  text-align: center;
+}
+
+/* --- Estilo da Lista de Habilidades --- */
+
+/* A lista <ul> que contém os itens */
+.skills-list {
+  list-style: none; /* Remove as "bolinhas" */
+  padding: 0;
+  margin: 0;
+  display: flex; /* ATIVA O FLEXBOX! */
+  flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+  justify-content: center; /* Centraliza os itens */
+}
+
+/* Cada item <li> da lista */
+.skill-item {
+  background-color: #007bff; /* Mesmo azul do nosso botão e links */
+  color: #ffffff; /* Texto branco */
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 16px; /* Espaçamento interno */
+  margin: 5px; /* Espaçamento externo (entre os itens) */
+  border-radius: 20px; /* Deixa com formato de "pílula" */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Mídia Query para telas menores */
+@media (max-width: 768px) {
+  .sobre-container {
+    padding: 80px 20px; /* Diminui o padding no celular */
+  }
+
+  .sobre-title {
+    font-size: 2rem;
+  }
+
+  .skills-title {
+    font-size: 1.5rem;
+  }
+}
+
+/* ... (Mantenha estilos existentes para .sobre-container e .sobre-content) ... */
+
+/* ESTILO DO TÍTULO DE HABILIDADES */
+.habilidades-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #444;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    text-align: center; /* Centraliza o título */
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* A MÁGICA DA GRADE (GRID) */
+.skills-grid {
+    display: grid;
+    /* Cria colunas de no mínimo 120px e se ajusta automaticamente */
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px; /* Espaço entre os cartões */
+    justify-items: center; /* Centraliza os cartões na grade */
+    padding-bottom: 50px;
+}
+
+/* --- Mídia Query (Responsividade) --- */
+@media (max-width: 600px) {
+    .skills-grid {
+        /* Em telas menores, aumenta a largura mínima para 100px para caber mais */
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 15px;
+    }
+}

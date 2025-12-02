@@ -1,0 +1,33 @@
+/* Container principal da seção Projetos */
+.projetos-container {
+    padding: 100px 40px; 
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+/* Título da seção Projetos */
+.projetos-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+/* A MÁGICA DA GRADE (GRID) PARA OS FLIP CARDS */
+.projetos-grid {
+    display: grid;
+    /* Colunas que se ajustam automaticamente, mantendo 300px de largura mínima */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Espaço entre os cartões */
+    justify-items: center; /* Centraliza os cartões dentro da coluna */
+    max-width: 1200px; /* Limita a largura da grade para telas muito grandes */
+    margin: 0 auto;
+}
+
+/* --- Mídia Query (Responsividade) --- */
+@media (max-width: 650px) {
+    .projetos-grid {
+        /* Em telas menores, garante que os cartões preencham a largura */
+        grid-template-columns: 1fr; 
+    }
+}

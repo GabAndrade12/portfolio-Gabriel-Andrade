@@ -1,0 +1,76 @@
+.contato-container {
+  /* Alternamos a cor de volta para o branco */
+  background-color: #ffffff;
+  padding: 100px 40px;
+  text-align: center;
+  
+  /* Vamos limitar a largura para melhor leitura, assim como na seção Sobre */
+  max-width: 800px;
+  margin: 0 auto; /* Centraliza o container */
+}
+
+.contato-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.contato-description {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 40px; /* Mais espaço antes dos botões */
+}
+
+/* O container dos botões/links */
+.contato-links {
+  display: flex; /* ATIVA O FLEXBOX! */
+  justify-content: center; /* Centraliza os botões */
+  flex-wrap: wrap; /* Permite que os botões quebrem a linha no celular */
+  gap: 20px; /* Adiciona um espaço entre os botões */
+}
+
+/* Estilo base para CADA botão de contato */
+.contato-link {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #ffffff; /* Texto branco */
+  padding: 12px 25px; /* Espaçamento interno */
+  border-radius: 5px; /* Bordas arredondadas */
+  min-width: 150px; /* Largura mínima para ficarem uniformes */
+  text-align: center;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.contato-link:hover {
+  transform: translateY(-3px); /* Efeito de "levantar" */
+}
+
+/* --- Cores Específicas para cada Botão --- */
+
+/* Cor azul do LinkedIn */
+.contato-link.linkedin {
+  background-color: #0077B5;
+}
+.contato-link.linkedin:hover {
+  background-color: #005582;
+}
+
+/* Cor escura do GitHub */
+.contato-link.github {
+  background-color: #333333;
+}
+.contato-link.github:hover {
+  background-color: #111111;
+}
+
+/* Cor principal do nosso site (azul) */
+.contato-link.email {
+  background-color: #007bff;
+}
+.contato-link.email:hover {
+  background-color: #0056b3;
+}

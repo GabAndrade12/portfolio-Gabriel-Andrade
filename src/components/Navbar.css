@@ -1,0 +1,78 @@
+/* O container principal do Navbar */
+.navbar-header { 
+ width: 100%;
+ padding: 30px 40px; 
+ background-color: #ffffff; 
+ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+ display: flex; 
+ /* ESTA LINHA FUNCIONARÁ AGORA: Joga os dois elementos (Logo e Lista) para os cantos */
+ justify-content: space-between; 
+ align-items: center; 
+ position: fixed; 
+ top: 0;
+ left: 0;
+ z-index: 1000; 
+ box-sizing: border-box; 
+}
+
+/* O container do link da logo */
+.navbar-logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    margin: 0; 
+    padding: 0;
+}
+
+/* A Imagem da Logo */
+.navbar-logo-img {
+    height: 60px; /* Tamanho final (ajuste se precisar) */
+    width: auto; 
+    margin: 0; 
+    padding: 0;
+    transition: transform 0.3s ease;
+}
+
+.navbar-logo-img:hover {
+    transform: scale(1.05); 
+}
+
+/* O container (lista <ul>) dos links */
+.navbar-links {
+ list-style: none; 
+ display: flex; 
+ margin: 0;
+ padding: 0;
+}
+
+/* Espaçamento entre os itens da lista */
+.navbar-links li {
+ margin-left: 30px; 
+}
+
+/* Os links <a> dentro da lista */
+.navbar-links a {
+ color: #555; 
+ text-decoration: none; 
+ font-size: 18px;
+ font-weight: 500;
+ transition: color 0.3s ease; 
+}
+
+/* Efeito "hover" (ao passar o mouse) */
+.navbar-links a:hover {
+ color: #007bff; 
+}
+
+/* --- Mídia Query (Responsividade) --- */
+@media (max-width: 600px) {
+    .navbar-header {
+        padding: 20px 20px;
+    }
+    .navbar-links li {
+        margin-left: 15px; 
+    }
+    .navbar-logo-img {
+        height: 45px; 
+    }
+}
